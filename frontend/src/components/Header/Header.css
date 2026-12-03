@@ -1,8 +1,10 @@
 .header{
     height: 34vw;
     margin: 30px auto;
-    background: url('/header_img.png') no-repeat;
-    background-size: contain;
+    background: url('/header_img.jpg') no-repeat center center;
+    background-size: cover;
+    border-radius: 18px;
+    overflow: hidden;
     position: relative;
 }
 
